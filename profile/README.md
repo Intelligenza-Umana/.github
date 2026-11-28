@@ -6,9 +6,11 @@ Intelligenza Umana is an independent engineering and applied research initiative
 
 Our interests include backend engineering, cybersecurity, data integrity, algorithms, distributed systems, AI reliability and developer tools. The initiative is currently maintained by its founder and is open to contributions.
 
-## Projects
+## Start here
 
-[Browse all public repositories](https://github.com/Intelligenza-Umana?tab=repositories) or visit the [website](https://intelligenza-umana-web.vercel.app/). Each repository documents its own purpose, maturity, installation, license and verification evidence. GitHub is the live catalog; this profile does not maintain a duplicate list.
+- [Explore the projects](https://github.com/Intelligenza-Umana?tab=repositories) for each project's current scope, setup, license and verification evidence.
+- [Find a first issue](https://github.com/search?q=org%3AIntelligenza-Umana+is%3Apublic+is%3Aissue+is%3Aopen+no%3Aassignee+label%3A%22good+first+issue%22&type=issues) to contribute documentation, testing or code.
+- [Visit the website](https://intelligenza-umana-web.vercel.app/) for the bilingual overview.
 
 ## How we work
 
