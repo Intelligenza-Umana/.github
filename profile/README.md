@@ -8,17 +8,11 @@ Our interests include backend engineering, cybersecurity, data integrity, algori
 
 ## Projects
 
-- [Learning Ledger](https://github.com/Intelligenza-Umana/iu-learning-ledger) — a local evidence ledger for AI-assisted learning.
-- [Spring Security Advisor](https://github.com/Intelligenza-Umana/iu-spring-security-advisor) — a Spring Boot security review assistant; its score is not a security certification.
-- [Project Lifecycle Skill](https://github.com/Intelligenza-Umana/iu-project-lifecycle-skill) — a skill for maintaining project context and handoffs; native host workflows remain unverified.
-- [IU Model Router](https://github.com/Intelligenza-Umana/iu-model-router) — an early model-routing skill for coding agents; Claude Code 2.1.332 routing has been verified in a documented headless run; Codex remains unverified.
+[Browse all public repositories](https://github.com/Intelligenza-Umana?tab=repositories) or visit the [website](https://intelligenza-umana-web.vercel.app/). Each repository documents its own purpose, maturity, installation, license and verification evidence. GitHub is the live catalog; this profile does not maintain a duplicate list.
 
-- [IU Skill Validator](https://github.com/Intelligenza-Umana/iu-skill-validator) — static skill-package validation; runtime verification remains separate.
-- [IU Agent Assurance](https://github.com/Intelligenza-Umana/iu-agent-assurance) — community-driven exploration of reproducible agent verification; no runtime implementation yet.
-- [IU Marketplace](https://github.com/Intelligenza-Umana/iu-marketplace) — Claude Code plugin catalog.
-- [IU Website](https://github.com/Intelligenza-Umana/intelligenza-umana-web) — public project and community portal.
+## How we work
 
-Projects have independent repositories and maturity levels. See the [official project registry](https://github.com/Intelligenza-Umana/intelligenza-umana/blob/main/docs/PROJECT_REGISTRY.md) for canonical URLs and status. A project label is not a cryptographic signature; release verification is still being developed.
+We start with a real problem, define constraints, consider alternatives, build the smallest useful solution and verify its behavior. AI output needs human review. Read our [manifesto](https://github.com/Intelligenza-Umana/intelligenza-umana/blob/main/MANIFESTO.md) and [engineering standard](https://github.com/Intelligenza-Umana/intelligenza-umana/blob/main/docs/ENGINEERING_STANDARD.md).
 
 ## Contribute
 
@@ -48,6 +42,6 @@ Choose an issue, comment with your intended approach, and discuss scope before s
 
 Contributions to public projects are welcome from everyone, regardless of experience. Organization membership and Discord are optional. Discuss scope in an issue before starting work, then submit a focused pull request with verification evidence and limitations. Use English for shared GitHub discussions.
 
-To become an organization member, [submit a membership request](https://github.com/Intelligenza-Umana/intelligenza-umana/issues/new?template=membership_request.md). The Discord numeric user ID is optional; the issue is public, so you may provide it privately instead. A maintainer reviews requests manually and sends an official GitHub invitation if approved. Sentinel is configured to assign the Contributor role on Discord entry; the Member role is assigned manually only after identity and accepted GitHub membership are verified. Neither membership nor a Discord role automatically grants repository write access.
+To become an organization member, [submit a membership request](https://github.com/Intelligenza-Umana/intelligenza-umana/issues/new?template=membership_request.md). The Discord numeric user ID is optional; the issue is public, so you may provide it privately instead. An organization owner reviews requests individually, considering sustained interest, demonstrated reliability, relevant skills or prior contributions (including work outside IU); prior IU contributions are not required. Approved applicants receive an official GitHub invitation. Sentinel is configured to assign the Contributor role on Discord entry; the Member role is assigned manually only after identity and accepted GitHub membership are verified. Neither membership nor a Discord role automatically grants repository write access.
 
 Follow the [code of conduct](https://github.com/Intelligenza-Umana/intelligenza-umana/blob/main/community/CODE_OF_CONDUCT.md) and [private security reporting policy](https://github.com/Intelligenza-Umana/intelligenza-umana/blob/main/SECURITY.md). Each project retains its own license, maturity and verification requirements.
