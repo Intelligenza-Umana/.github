@@ -1,3 +1,5 @@
 # Governance
 
 Intelligenza Umana is currently founder-maintained. Anyone may propose changes or contribute through issues and pull requests. Maintainers review changes for relevance, quality, security and maintainability. Organization membership and write access are not prerequisites for contributing; elevated permissions may be granted based on demonstrated trust and project needs. The founder retains final responsibility for project direction and access management. This lightweight model may evolve as the community grows.
+
+Membership recognizes people interested in ongoing collaboration, including applicants with relevant experience outside IU. It is not a seniority rank or a requirement for contributing. The founder reviews requests individually; membership alone grants no elevated repository permissions. See the [foundation governance](https://github.com/Intelligenza-Umana/intelligenza-umana/blob/main/docs/GOVERNANCE.md) and [onboarding](https://github.com/Intelligenza-Umana/intelligenza-umana/blob/main/community/ONBOARDING.md) for the authoritative rules.

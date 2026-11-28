@@ -8,4 +8,6 @@ Everyone is welcome to contribute, regardless of experience. Membership is not r
 - Understand and review any AI-generated work; disclose material AI assistance.
 - Respond respectfully to review. Maintainers decide whether to merge as capacity allows.
 
-Read the [full contribution guide](https://github.com/fabiozagaria/intelligenza-umana/blob/main/CONTRIBUTING.md) and [engineering standard](https://github.com/fabiozagaria/intelligenza-umana/blob/main/docs/ENGINEERING_STANDARD.md). Never publish secrets or exploitable vulnerabilities in issues.
+Read the [full contribution guide](https://github.com/Intelligenza-Umana/intelligenza-umana/blob/main/CONTRIBUTING.md) and [engineering standard](https://github.com/Intelligenza-Umana/intelligenza-umana/blob/main/docs/ENGINEERING_STANDARD.md). Never publish secrets or exploitable vulnerabilities in issues.
+
+Public contributions use issues, forks and pull requests; no membership is required. For voluntary membership and the separate permission model, see [onboarding](https://github.com/Intelligenza-Umana/intelligenza-umana/blob/main/community/ONBOARDING.md).
